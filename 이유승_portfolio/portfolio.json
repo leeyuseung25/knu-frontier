@@ -1,0 +1,90 @@
+{
+  "student_info": {
+    "name": "이유승",
+    "student_id": "20090205",
+    "created_date": "2026-01-23"
+  },
+  "works": [
+    {
+      "session": 1,
+      "timestamp": "2026-01-23 05:40:51",
+      "prompt": "really cute cat in the bathroom",
+      "negative_prompt": "-",
+      "technique": "기본 프롬프팅",
+      "notes": "AI가 이미지를 만드는 걸 보니 신기하고 좋았습니다",
+      "image_path": "images/session1_1.png"
+    },
+    {
+      "session": 2,
+      "timestamp": "2026-01-23 05:48:01",
+      "prompt": "a cat",
+      "negative_prompt": "-",
+      "technique": "Zero-shot 프롬프팅",
+      "notes": "정확한 프롬프트가 더 좋고 정확한 결과물을 만든다는 사실을 알 수 있었습니다",
+      "image_path": "images/session2_1.png"
+    },
+    {
+      "session": 2,
+      "timestamp": "2026-01-23 05:48:01",
+      "prompt": "a fluffy orange cat sitting on a vintage armchair, warm sunlight streaming through window, photorealistic, highly detailed, 8k resolution",
+      "negative_prompt": "-",
+      "technique": "상세 프롬프팅",
+      "notes": "정확한 프롬프트가 더 좋고 정확한 결과물을 만든다는 사실을 알 수 있었습니다",
+      "image_path": "images/session2_2.png"
+    },
+    {
+      "session": 3,
+      "timestamp": "2026-01-23 05:55:33",
+      "prompt": "boy and girl is sitting on the moon, cyberpunk style, neon lights, rain, futuristic city, dark atmosphere, dramatic lighting, strong shadows, cinematic, wide shot, panoramic view",
+      "negative_prompt": "-",
+      "technique": "스타일 프롬프팅",
+      "notes": "지브리 스타일이나 사이버 펑크와 같은 구체적 예시가 프롬프트로써 생성물에 미친 영향을 알게되었습니다",
+      "image_path": "images/session3_1.png"
+    },
+    {
+      "session": 2,
+      "timestamp": "2026-01-23 05:57:14",
+      "prompt": "house ",
+      "negative_prompt": "-",
+      "technique": "Zero-shot 프롬프팅",
+      "notes": "프롬프트에 디테일을 입력하는 것이 얼마나 중요한 것인지 알게되었습니다",
+      "image_path": "images/session2_3.png"
+    },
+    {
+      "session": 4,
+      "timestamp": "2026-01-23 06:19:52",
+      "prompt": "a beautiful portrait of a young woman, elegant dress, garden background, soft lighting",
+      "negative_prompt": "bad hands, extra fingers, mutated hands, poorly drawn face, mutation, deformed, ugly",
+      "technique": "네거티브 프롬프팅",
+      "notes": "긍정적으로 생각하는 것 부정적으로 생각하는 것 그리고 이에 대한 자유도를 중첩적으로 이용하여 생성하게 되었을떄 그림이 크게 달라진다는 사실을 알  수 있었습니다",
+      "image_path": "images/session4_1.png"
+    },
+    {
+      "session": 5,
+      "timestamp": "2026-01-23 06:29:30",
+      "prompt": "alone",
+      "negative_prompt": "blurry, low quality, distorted, text, watermark",
+      "technique": "Step-back 프롬프팅",
+      "notes": "스텝백에서 제가 요구하고자 하는 점의 근본적인 점부터 차근 차근 AI에게 지시하는 점을 통해 AI가 더 나은 내용을 작성할수 있다는 사실이 흥미로웠던 것 같습니다.",
+      "image_path": "images/session5_1.png"
+    },
+    {
+      "session": 6,
+      "timestamp": "2026-01-23 06:35:15",
+      "prompt": "boy wearing school suit, reading many book, in the biggest library, holy and shadow",
+      "negative_prompt": "blurry, low quality",
+      "technique": "CoT 레이어 빌딩",
+      "notes": "구체적인 조건 즉 레이어를 통해 그 점이 제 결과물로 녹아드는 점을 알게 되었습니다.",
+      "image_path": "images/session6_1.png"
+    },
+    {
+      "session": 7,
+      "timestamp": "2026-01-23 06:41:15",
+      "prompt": "A boy in a school uniform sitting surrounded by books in a vast library, reading, depicted using one-point perspective centered on him, with a profound and mysterious atmosphere., fantasy art, magical, epic, detailed illustration, cinematic, dramatic lighting, movie still",
+      "negative_prompt": "blurry, low quality, distorted, ugly, bad anatomy",
+      "technique": "종합",
+      "notes": "최종적으로 배운 점을 종합해서 작성하니 확실히 만족스런 결과가 나온 것 같습니다",
+      "image_path": "images/session7_1.png"
+    }
+  ]
+}
